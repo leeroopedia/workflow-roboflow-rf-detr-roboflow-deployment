@@ -1,0 +1,30 @@
+# Roboflow Deployment Configuration
+# ===================================
+# Edit this file to configure your RF-DETR model deployment to Roboflow.
+
+# Roboflow account settings
+roboflow:
+  # Your Roboflow API key (or set ROBOFLOW_API_KEY environment variable)
+  api_key: null
+  # Roboflow workspace name (found in your Roboflow dashboard URL)
+  workspace: "my-workspace"
+  # Roboflow project ID
+  project_id: "my-project"
+  # Project version number to deploy to
+  version: "1"
+
+# Model settings
+model:
+  # Model size variant: nano, small, medium, base, large
+  size: "base"
+  # Path to the trained model checkpoint (.pth file)
+  checkpoint: "checkpoint_best_total.pth"
+  # Device for loading the model (cpu or cuda)
+  device: "cpu"
+
+# Inference settings (for testing after deployment)
+inference:
+  # Image path or URL to test inference on
+  test_image: null
+  # Confidence threshold for detections
+  confidence_threshold: 0.5
